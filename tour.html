@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#7c1f2c"><meta name="description" content="สำรวจแผนที่จำลอง 3 มิติ โรงเรียนมหาไถ่ศึกษาเลย"><title>เยี่ยมชมโรงเรียน 3D | โรงเรียนมหาไถ่ศึกษาเลย</title><link rel="icon" type="image/jpeg" href="assets/school-emblem-v2.jpg"><link rel="stylesheet" href="styles.css"></head><body>  <a class="skip-link" href="#main">ข้ามไปยังเนื้อหาหลัก</a>
+  <header class="site-header"><div class="header-inner">
+    <a class="brand" href="index.html#home" aria-label="หน้าแรก โรงเรียนมหาไถ่ศึกษาเลย">
+      <img class="brand-logo" src="assets/school-emblem-v2.jpg" alt="ตราสัญลักษณ์โรงเรียนมหาไถ่ศึกษาเลย">
+      <span class="brand-copy"><strong>โรงเรียนมหาไถ่ศึกษาเลย</strong><small>HOLY REDEEMER LOEI SCHOOL</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="เปิดเมนู" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav" aria-label="เมนูหลัก">
+      <a href="index.html#home">หน้าแรก</a><a href="about.html">เกี่ยวกับโรงเรียน</a><a href="tour.html">เยี่ยมชม 3D</a>
+      <a href="index.html#places">อาคารและสถานที่</a><a href="index.html#activities">กิจกรรม</a><a class="nav-contact" href="index.html#contact">ติดต่อเรา</a>
+    </nav>
+  </div></header>
+  <main id="main"><section class="page-banner"><div class="wrap"><p class="section-kicker">VIRTUAL CAMPUS EXPERIENCE</p><h1>เยี่ยมชมโรงเรียน <em>แบบ 3D</em></h1><p>เลือกอาคารบนแผนที่จำลองเพื่อดูข้อมูลเบื้องต้นของสถานที่</p></div></section>
+    <section class="section tour-section" id="tour">
+      <div class="wrap">
+        <div class="section-heading centered">
+          <p class="section-kicker">VIRTUAL CAMPUS</p>
+          <h2>เยี่ยมชมโรงเรียน <em>แบบ 3D</em></h2>
+          <p>เลือกอาคารบนแผนที่จำลองเพื่อดูข้อมูลเบื้องต้นของสถานที่</p>
+        </div>
+        <div class="tour-layout">
+          <div class="map-frame">
+            <div class="map-topline"><span><i class="live-dot"></i> CAMPUS EXPLORER</span><button class="map-expand-button" type="button" id="mapExpandButton">ขยายแผนที่ <span aria-hidden="true">⤢</span></button></div>
+            <svg class="campus-map" viewBox="0 0 1000 650" role="img" aria-labelledby="mapTitle mapDesc">
+              <title id="mapTitle">แผนที่จำลอง 3 มิติ โรงเรียนมหาไถ่ศึกษาเลย</title>
+              <desc id="mapDesc">ผังจำลองมุมมองเฉียง แสดงอาคารเรียนสามหลัง ทางเดิน พื้นที่สีเขียว และทางเข้า สามารถเลือกอาคารเพื่ออ่านข้อมูลได้</desc>
+              <defs>
+                <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#edf2e7"/><stop offset="1" stop-color="#d8e5d2"/></linearGradient>
+                <linearGradient id="roof" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a83c45"/><stop offset="1" stop-color="#6d1825"/></linearGradient>
+                <linearGradient id="wall" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#e7ddca"/></linearGradient>
+                <filter id="shadow" x="-30%" y="-30%" width="170%" height="180%"><feDropShadow dx="0" dy="9" stdDeviation="7" flood-color="#294332" flood-opacity=".2"/></filter>
+              </defs>
+              <path d="M500 34 L940 250 L505 612 L65 390 Z" fill="url(#ground)" stroke="#c6d5bf" stroke-width="3"/>
+              <path d="M500 80 L865 258 L505 555 L140 380 Z" fill="none" stroke="#cad8c2" stroke-width="2" stroke-dasharray="7 8"/>
+              <path d="M500 555 L500 485 L590 410 L680 335" fill="none" stroke="#fff" stroke-width="34" stroke-linecap="round" opacity=".85"/>
+              <path d="M500 555 L500 485 L590 410 L680 335" fill="none" stroke="#d4c8b4" stroke-width="2" stroke-dasharray="8 9"/>
+              <path d="M295 282 L500 382 L710 250" fill="none" stroke="#fff" stroke-width="24" opacity=".75"/>
+              <path d="M295 282 L500 382 L710 250" fill="none" stroke="#d4c8b4" stroke-width="2" stroke-dasharray="7 7"/>
+              <path d="M140 380 L255 438 L330 376 L215 318 Z" fill="#c9dfb8" opacity=".9"/>
+              <path d="M670 432 L790 495 L870 429 L748 367 Z" fill="#c9dfb8" opacity=".9"/>
+              <path d="M365 135 L445 96 L520 133 L438 175 Z" fill="#c9dfb8" opacity=".9"/>
+              <g opacity=".9">
+                <path d="M690 470 L815 405 L886 440 L761 508 Z" fill="#b9d0d4" stroke="#8aa8ac" stroke-width="3"/>
+                <path d="M752 487 L814 454 L814 420" fill="none" stroke="#fff" stroke-width="3"/>
+                <path d="M774 465 L838 432" stroke="#fff" stroke-width="3"/>
+              </g>
+              <g class="tree"><ellipse cx="216" cy="390" rx="25" ry="11" fill="#9ab18e"/><path d="M214 385 l4 -23" stroke="#80674b" stroke-width="6"/><circle cx="215" cy="355" r="22" fill="#6d9970"/><circle cx="199" cy="363" r="14" fill="#83ad7e"/></g>
+              <g class="tree"><ellipse cx="820" cy="360" rx="25" ry="11" fill="#9ab18e"/><path d="M818 355 l4 -23" stroke="#80674b" stroke-width="6"/><circle cx="819" cy="325" r="22" fill="#6d9970"/><circle cx="803" cy="333" r="14" fill="#83ad7e"/></g>
+              <g class="tree"><ellipse cx="360" cy="465" rx="25" ry="11" fill="#9ab18e"/><path d="M358 460 l4 -23" stroke="#80674b" stroke-width="6"/><circle cx="359" cy="430" r="22" fill="#6d9970"/><circle cx="343" cy="438" r="14" fill="#83ad7e"/></g>
+              <g class="tree"><ellipse cx="605" cy="145" rx="25" ry="11" fill="#9ab18e"/><path d="M603 140 l4 -23" stroke="#80674b" stroke-width="6"/><circle cx="604" cy="110" r="22" fill="#6d9970"/><circle cx="588" cy="118" r="14" fill="#83ad7e"/></g>
+
+              <g class="map-building" data-place="piti" role="button" tabindex="0" aria-label="เลือกอาคารปีติมมหาการุญ">
+                <ellipse cx="360" cy="252" rx="126" ry="38" fill="#9aab95" opacity=".28"/>
+                <g filter="url(#shadow)">
+                  <path d="M260 205 L362 153 L466 204 L364 257 Z" fill="url(#roof)" stroke="#6d1825" stroke-width="3"/>
+                  <path d="M260 205 L364 257 L364 352 L260 300 Z" fill="url(#wall)" stroke="#c7b89f" stroke-width="2"/>
+                  <path d="M364 257 L466 204 L466 300 L364 352 Z" fill="#d8cbb7" stroke="#b8a88f" stroke-width="2"/>
+                  <path d="M275 219 L275 293 M295 229 L295 303 M315 239 L315 313 M335 249 L335 323" stroke="#9eabb0" stroke-width="9"/>
+                  <path d="M382 265 L382 342 M405 253 L405 330 M428 241 L428 318" stroke="#93a4a8" stroke-width="9"/>
+                  <path d="M250 202 L363 143 L478 200 L466 207 L364 157 L261 210 Z" fill="#bd6870"/>
+                </g>
+                <text x="364" y="130" text-anchor="middle" class="map-label">อาคารปีติมมหาการุญ</text>
+                <circle class="map-target" cx="364" cy="145" r="8"/>
+              </g>
+
+              <g class="map-building" data-place="mary" role="button" tabindex="0" aria-label="เลือกอาคารเซนต์เมรี่">
+                <ellipse cx="585" cy="306" rx="112" ry="34" fill="#9aab95" opacity=".28"/>
+                <g filter="url(#shadow)">
+                  <path d="M500 263 L588 219 L676 263 L588 308 Z" fill="url(#roof)" stroke="#6d1825" stroke-width="3"/>
+                  <path d="M500 263 L588 308 L588 390 L500 345 Z" fill="url(#wall)" stroke="#c7b89f" stroke-width="2"/>
+                  <path d="M588 308 L676 263 L676 345 L588 390 Z" fill="#d8cbb7" stroke="#b8a88f" stroke-width="2"/>
+                  <path d="M516 275 L516 338 M537 286 L537 349 M558 297 L558 360" stroke="#93a4a8" stroke-width="9"/>
+                  <path d="M605 316 L605 381 M626 305 L626 370 M648 294 L648 359" stroke="#93a4a8" stroke-width="9"/>
+                  <path d="M490 260 L588 211 L685 260 L676 266 L588 224 L500 267 Z" fill="#bd6870"/>
+                </g>
+                <text x="588" y="199" text-anchor="middle" class="map-label">อาคารเซนต์เมรี่</text>
+                <circle class="map-target" cx="588" cy="214" r="8"/>
+              </g>
+
+              <g class="map-building" data-place="dominic" role="button" tabindex="0" aria-label="เลือกอาคารดอมินิก ซาวีโอ">
+                <ellipse cx="735" cy="245" rx="100" ry="31" fill="#9aab95" opacity=".28"/>
+                <g filter="url(#shadow)">
+                  <path d="M663 207 L740 168 L817 207 L740 247 Z" fill="url(#roof)" stroke="#6d1825" stroke-width="3"/>
+                  <path d="M663 207 L740 247 L740 319 L663 279 Z" fill="url(#wall)" stroke="#c7b89f" stroke-width="2"/>
+                  <path d="M740 247 L817 207 L817 279 L740 319 Z" fill="#d8cbb7" stroke="#b8a88f" stroke-width="2"/>
+                  <path d="M678 215 L678 273 M697 225 L697 283 M716 235 L716 293" stroke="#93a4a8" stroke-width="8"/>
+                  <path d="M755 254 L755 311 M774 244 L774 301 M793 234 L793 291" stroke="#93a4a8" stroke-width="8"/>
+                  <path d="M654 204 L740 161 L826 203 L817 210 L740 174 L663 214 Z" fill="#bd6870"/>
+                </g>
+                <text x="740" y="150" text-anchor="middle" class="map-label">อาคารดอมินิก ซาวีโอ</text>
+                <circle class="map-target" cx="740" cy="164" r="8"/>
+              </g>
+
+              <g class="map-building" data-place="gate" role="button" tabindex="0" aria-label="เลือกทางเข้าโรงเรียน">
+                <path d="M440 526 L500 495 L560 526 L500 558 Z" fill="#c6ad85" stroke="#957d5d" stroke-width="3"/>
+                <path d="M455 520 L455 548 M545 520 L545 548" stroke="#7c1f2c" stroke-width="9"/>
+                <path d="M450 520 L550 520" stroke="#7c1f2c" stroke-width="8"/>
+                <text x="500" y="588" class="map-label" text-anchor="middle">ทางเข้าโรงเรียน</text>
+                <circle class="map-target" cx="500" cy="505" r="7"/>
+              </g>
+              <text x="155" y="340" class="map-small-label">พื้นที่สีเขียว</text>
+              <text x="810" y="525" class="map-small-label">พื้นที่กิจกรรม</text>
+            </svg>
+            <div class="map-disclaimer"><span>ⓘ</span> แผนผัง 3D นี้เป็นภาพจำลองแนวคิด ตำแหน่งและสัดส่วนอาคารยังไม่ใช่ผังจริงของโรงเรียน</div>
+          </div>
+          <aside class="place-panel" aria-live="polite">
+            <p class="section-kicker">EXPLORE A PLACE</p>
+            <div class="place-number" id="placeNumber">01 / 04</div>
+            <h3 id="placeTitle">อาคารปีติมมหาการุญ</h3>
+            <p id="placeDescription">เลือกอาคารบนแผนที่เพื่อดูข้อมูลสถานที่ รายละเอียดในส่วนนี้เป็นข้อมูลตัวอย่างและสามารถปรับแก้ได้เมื่อได้รับข้อมูลจากโรงเรียน</p>
+            <figure class="place-photo-frame" id="placePhotoFrame" hidden>
+              <img id="placePhoto" src="assets/building-saint-mary.jpg" alt="ภาพอาคารเซนต์เมรี่ โรงเรียนมหาไถ่ศึกษาเลย">
+              <figcaption>ภาพถ่ายจริง: อาคารเซนต์เมรี่</figcaption>
+            </figure>
+            <div class="place-meta"><span class="pin-icon">⌖</span><span id="placeType">อาคารเรียน</span></div>
+            <div class="place-select-list" role="group" aria-label="เลือกสถานที่">
+              <button class="place-select active" data-select="piti"><span>01</span> อาคารปีติมมหาการุญ <b>↗</b></button>
+              <button class="place-select" data-select="mary"><span>02</span> อาคารเซนต์เมรี่ <b>↗</b></button>
+              <button class="place-select" data-select="dominic"><span>03</span> อาคารดอมินิก ซาวีโอ <b>↗</b></button>
+              <button class="place-select" data-select="gate"><span>04</span> ทางเข้าโรงเรียน <b>↗</b></button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+</main>
+  <footer class="site-footer"><div class="wrap footer-inner"><a class="footer-brand" href="index.html#home">HOLY REDEEMER LOEI SCHOOL</a><span>© <span id="year"></span> Virtual Campus Concept</span><a href="index.html#home">กลับหน้าแรก ↑</a></div><div class="wrap footer-note">เว็บไซต์ต้นแบบเพื่อการนำเสนอและประชาสัมพันธ์ ไม่ใช่เว็บไซต์ทางการของโรงเรียน ข้อมูล ภาพ และผังสถานที่ควรได้รับการตรวจสอบและอนุญาตก่อนเผยแพร่จริง</div></footer>  <div class="image-viewer" id="imageViewer" role="dialog" aria-modal="true" aria-label="ดูภาพขนาดใหญ่" aria-hidden="true" hidden>
+    <div class="image-viewer-panel">
+      <button class="image-viewer-close" id="imageViewerClose" type="button" aria-label="ปิดภาพ">×</button>
+      <div class="image-viewer-media" id="imageViewerMedia"></div>
+      <p class="image-viewer-caption" id="imageViewerCaption"></p>
+      <p class="image-viewer-help">แตะภาพเพื่อดูขนาดจริง 1:1 · กด Esc หรือแตะพื้นที่ด้านนอกเพื่อปิด</p>
+    </div>
+  </div>
+<script src="script.js"></script></body></html>
