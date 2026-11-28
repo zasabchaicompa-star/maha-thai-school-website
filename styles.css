@@ -49,3 +49,21 @@ body.image-viewer-open{overflow:hidden}
 .image-viewer-media.is-zoomed img{max-width:none;max-height:none;width:auto;height:auto;object-fit:unset;cursor:zoom-out}
 .image-viewer-media:not(.is-zoomed) img{cursor:zoom-in}
 .image-viewer-map{cursor:default}
+
+
+/* Dedicated page heading for the multi-page school website */
+.page-banner{
+  min-height:250px;
+  display:flex;
+  align-items:center;
+  padding:66px 0 58px;
+  color:#fff;
+  background:linear-gradient(115deg,rgba(48,12,20,.97),rgba(124,31,44,.88)),
+    radial-gradient(circle at 82% 20%,rgba(205,174,112,.22),transparent 34%);
+  border-bottom:3px solid var(--gold);
+}
+.page-banner .section-kicker{color:var(--gold-light);margin-bottom:12px}
+.page-banner h1{font-size:clamp(34px,5vw,52px);font-weight:500;line-height:1.3;margin:0 0 12px}
+.page-banner h1 em{color:var(--gold-light);font-style:normal}
+.page-banner p:last-child{font-size:14px;line-height:1.8;color:rgba(255,255,255,.78);margin:0}
+@media(max-width:760px){.page-banner{min-height:205px;padding:48px 0}.page-banner h1{font-size:34px}.page-banner p:last-child{font-size:12px}}
